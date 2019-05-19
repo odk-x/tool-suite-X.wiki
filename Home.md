@@ -8,7 +8,7 @@ ODK-X is a tool suite designed for complex workflows and for use by projects wit
 _Note for users:_ this wiki is aimed at helping developers and technical contributors. For information on how to get started as a user of ODK-X, see our [online documentation](https://docs.opendatakit.org/odk-x/), or to learn more about the Open Data Kit project, visit [https://opendatakit.org/](https://opendatakit.org/).
 
 ## Release notes
-[Combined release notes](https://github.com/opendatakit/tool-suite-X/wiki/ODK-X-Tool-Suite-Release-Notes) for all ODK-X Tool Suite projects.
+View the [combined release notes](https://github.com/opendatakit/tool-suite-X/wiki/ODK-X-Tool-Suite-Release-Notes) for all ODK-X Tool Suite projects.
 
 # Tool suite
 
@@ -25,5 +25,5 @@ _Note for users:_ this wiki is aimed at helping developers and technical contrib
 ## Technologies (_needs checking for relevance_)
 A list of the [technologies used in ODK-X tools](https://github.com/opendatakit/opendatakit/wiki/Tools-Suite-Technologies)
 
-## User documentation
-Our user documentation is [here](https://docs.opendatakit.org/odk-x/)
+## Online documentation
+[Online documentation for ODK-X](https://docs.opendatakit.org/odk-x/)
