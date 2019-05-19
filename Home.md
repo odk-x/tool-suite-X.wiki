@@ -22,8 +22,8 @@ View the [combined release notes](https://github.com/opendatakit/tool-suite-X/wi
 | [Sync Endpoint](https://github.com/opendatakit/sync-endpoint) | A cloud server to host data and application files, and to support bi-directional data synchronization across disconnected mobile devices |
 |[ODK Suitcase](https://github.com/opendatakit/suitcase)| A desktop tool for synchronizing data with a cloud endpoint|
 
-## Technologies (_needs checking for relevance_)
-A list of the [technologies used in ODK-X tools](https://github.com/opendatakit/opendatakit/wiki/Tools-Suite-Technologies)
-
 ## Online documentation
 [Online documentation for ODK-X](https://docs.opendatakit.org/odk-x/)
+
+## Technologies (_needs checking for relevance_)
+A list of the [technologies used in ODK-X tools](https://github.com/opendatakit/opendatakit/wiki/Tools-Suite-Technologies)
