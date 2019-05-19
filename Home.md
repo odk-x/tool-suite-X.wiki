@@ -13,12 +13,12 @@ Our user documentation is [here](https://docs.opendatakit.org/)
 | Project Name | Details |
 |--------------|---------|
 | [Services](https://github.com/opendatakit/services) | webserver, database services and content providers |
-| | [Combined Release Notes](https://github.com/opendatakit/opendatakit/wiki/Tools-Suite-Release-Notes) |
+| | [Combined Release Notes](https://github.com/opendatakit/tool-suite-X/wiki/ODK-X-Tool-Suite-Release-Notes) |
 | | [Technologies](https://github.com/opendatakit/opendatakit/wiki/Tools-Suite-Technologies) |
 | [Survey](https://github.com/opendatakit/survey) | survey app (akin to Collect) |
-| | [Combined Release Notes](https://github.com/opendatakit/opendatakit/wiki/Tools-Suite-Release-Notes) |
+| | [Combined Release Notes](https://github.com/opendatakit/tool-suite-X/wiki/ODK-X-Tool-Suite-Release-Notes) |
 | | [Technologies](https://github.com/opendatakit/opendatakit/wiki/Tools-Suite-Technologies) |
-| [Tables](https://github.com/opendatakit/tables) | app-level navigation and table-level display graph and report | | [Combined Release Notes](https://github.com/opendatakit/opendatakit/wiki/Tools-Suite-Release-Notes) |
+| [Tables](https://github.com/opendatakit/tables) | app-level navigation and table-level display graph and report | | [Combined Release Notes](https://github.com/opendatakit/tool-suite-X/wiki/ODK-X-Tool-Suite-Release-Notes) |
 | | [Technologies](https://github.com/opendatakit/opendatakit/wiki/Tools-Suite-Technologies) |
 | [Application Designer](https://github.com/opendatakit/app-designer) | design an ODK 2.0 app |
 | | [Hosting on Static Webserver](https://github.com/opendatakit/opendatakit/wiki/Hosting-AppDesigner-On-Static-WebServer) |
