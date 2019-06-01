@@ -3,6 +3,18 @@
 The ODK-X tools share common libraries. This attempts to describe all the changes, by revision, across the various tools.
 
 # Change Log
+## 2.1.3 
+Revision: **232**  
+Release Date: **May 31, 2019**
+
+### Changes
+  * Added swipe to Survey
+  * Added QR Code Generator to App-Designer
+  * Added support for selecting images with content URIs
+  * Upgrade Android Gradle plugin and various libraries
+### Fixes
+  * [#61](https://github.com/opendatakit/tool-suite-X/issues/61) Tables crashes when deleting a row from Spreadsheet view
+
 ## 2.1.2 
 Revision: **230**  
 Release Date: **March 22, 2019**
