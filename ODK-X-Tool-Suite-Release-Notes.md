@@ -8,13 +8,16 @@ Revision: **232**
 Release Date: **May 31, 2019**
 
 ### Changes
+  * Alpha release of Submit
+      * Including improved user interactions for WiFi Direct data syncing
   * Added swipe to Survey
   * Added QR Code Generator to App-Designer
   * Added support for selecting images with content URIs
   * Changed tool names from ODK to ODK-X
-  * Alpha release of Submit
+  
 ### Fixes
   * [#61](https://github.com/opendatakit/tool-suite-X/issues/61) Tables crashes when deleting a row from Spreadsheet view
+  * [#100](https://github.com/opendatakit/tool-suite-X/issues/100) Replace "quota message" with errors number
 
 ## 2.1.2 
 Revision: **230**  
