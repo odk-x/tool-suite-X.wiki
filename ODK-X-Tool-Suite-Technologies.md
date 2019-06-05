@@ -2,6 +2,8 @@
 
 This document lists the libraries we use in the ODK-X tools.
 
+**The contents need updating.** 
+
 # Javascript
 
 The active list of 3rd party libraries can be found in the `libs` directory.
