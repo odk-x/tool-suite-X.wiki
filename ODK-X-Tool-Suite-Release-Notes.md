@@ -3,6 +3,24 @@
 The ODK-X tools share common libraries. This attempts to describe all the changes, by revision, across the various tools.
 
 # Change Log
+## 2.1.4 
+Revision: **234**  
+Release Date: **August 5, 2019**
+
+### Changes
+  * Upgraded Android tools to use Gradle 5 and AndroidX
+  * Explicitly set useCleartextTraffic to true in Android tools
+  * Updated Spanish translations in Android tools
+  * Updated libraries in App-Designer
+  * Added birthday prompt to App-Designer
+  * Fixed Next and Back button style in App-Designer
+  * Updated js-xlsx to 0.14.1 in App-Designer
+  * Added functionality to allow user to specify which port to use for App-Designer
+  * Created 'grunt empty' task to provide an empty app-designer
+  
+### Fixes
+  * [#64](https://github.com/opendatakit/tool-suite-X/issues/64) Unable to save as complete if _savepoint_timestamp is in the future
+
 ## 2.1.3 
 Revision: **232**  
 Release Date: **May 31, 2019**
