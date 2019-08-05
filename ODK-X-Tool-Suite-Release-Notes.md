@@ -9,12 +9,12 @@ Release Date: **August 5, 2019**
 
 ### Changes
   * Upgraded Android tools to use Gradle 5 and AndroidX
-  * Explicitly set useCleartextTraffic to true in Android tools
+  * Set useCleartextTraffic to true in Android tools
   * Updated Spanish translations in Android tools
-  * Updated libraries in App-Designer
+  * Updated Handlebars, Backbone, RequireJS, and jQuery libraries and removed Chai library in App-Designer
   * Added birthday prompt to App-Designer
   * Fixed Next and Back button style in App-Designer
-  * Updated js-xlsx to 0.14.1 in App-Designer
+  * Updated js-xlsx library to 0.14.1 in App-Designer
   * Added functionality to allow user to specify which port to use for App-Designer
   * Created 'grunt empty' task to provide an empty app-designer
   
