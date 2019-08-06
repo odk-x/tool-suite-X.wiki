@@ -19,7 +19,8 @@ Release Date: **August 5, 2019**
   * Created 'grunt empty' task to provide an empty app-designer
   
 ### Fixes
-  * [#64](https://github.com/opendatakit/tool-suite-X/issues/64) Unable to save as complete if _savepoint_timestamp is in the future
+  * [#64](https://github.com/opendatakit/tool-suite-X/issues/64) Unable to save as complete if _savepoint_timestamp is in the future.
+  * [#98](https://github.com/opendatakit/tool-suite-X/issues/98) Provide an Application Designer zip package without example tables/forms and other non-essential files.
 
 ## 2.1.3 
 Revision: **232**  
