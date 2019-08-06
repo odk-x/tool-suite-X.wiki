@@ -8,7 +8,8 @@ Revision: **234**
 Release Date: **August 5, 2019**
 
 ### Changes
-  * Upgraded Android tools to use Gradle 5 and AndroidX
+  * Upgraded Android tools to use Gradle 5
+  * Switched from AppCompat to AndroidX libraries
   * Set useCleartextTraffic to true in Android tools
   * Updated Spanish translations in Android tools
   * Updated Handlebars, Backbone, RequireJS, and jQuery libraries and removed Chai library in App-Designer
