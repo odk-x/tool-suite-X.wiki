@@ -16,7 +16,6 @@ Release Date: **August 5, 2019**
   * Fixed Next and Back button style in App-Designer
   * Updated js-xlsx library to 0.14.1 in App-Designer
   * Added functionality to allow user to specify which port to use for App-Designer
-  * Created 'grunt empty' task to provide an empty app-designer
   
 ### Fixes
   * [#64](https://github.com/opendatakit/tool-suite-X/issues/64) Unable to save as complete if _savepoint_timestamp is in the future.
