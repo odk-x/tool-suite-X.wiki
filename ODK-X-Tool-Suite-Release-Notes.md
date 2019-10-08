@@ -8,7 +8,7 @@ Revision: **236**
 Release Date: **October 7, 2019**
 
 ### Changes
-  * ALPHA release of Notify
+  * ALPHA release of Notify ([Desktop Application](https://github.com/opendatakit/skunkworks-parrot) and [Mobile Application](https://github.com/opendatakit/skunkworks-bat))
   * Upgrade to Gradle 5.4.1 and Android Plugin 3.5.1
   * Upgraded AndroidX libraries
   * Improve Android 9 compatibility
