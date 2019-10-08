@@ -3,6 +3,25 @@
 The ODK-X tools share common libraries. This attempts to describe all the changes, by revision, across the various tools.
 
 # Change Log
+## 2.1.5
+Revision: **236**  
+Release Date: **October 7, 2019**
+
+### Changes
+  * ALPHA release of Notify
+  * Upgrade to Gradle 5.4.1 and Android Plugin 3.5.1
+  * Upgraded AndroidX libraries
+  * Improve Android 9 compatibility
+  * Fix logging in Survey
+  * Fix dialog manager
+  * Update NGINX version for sync-endpoint-default-setup 
+  
+### Fixes
+  * [#103](https://github.com/opendatakit/tool-suite-X/issues/103) app-designer tabs are not viewable if window width is too small
+  * [#113](https://github.com/opendatakit/tool-suite-X/issues/113) select_one_integer does not re-render when the value has been modified
+  * [#114](https://github.com/opendatakit/tool-suite-X/issues/114) Failure to Authenticate in Services 2.1.4
+
+
 ## 2.1.4 
 Revision: **234**  
 Release Date: **August 5, 2019**
