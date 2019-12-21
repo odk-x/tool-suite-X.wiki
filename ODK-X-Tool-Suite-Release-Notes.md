@@ -3,6 +3,19 @@
 The ODK-X tools share common libraries. This attempts to describe all the changes, by revision, across the various tools.
 
 # Change Log
+## 2.1.6
+Revision: **238**  
+Release Date: **December 20, 2019**
+
+### Changes
+  * Update Spanish translations in all tools
+  * Update build libraries and plugins
+  * Update node.js dependencies in Application-Designer
+  * Remove current date as the default for the birthdate prompt in Application-Designer  
+ 
+### Fixes
+  *  [#60](https://github.com/opendatakit/tool-suite-X/issues/60) Auto load user defined home screen in tables after sync
+
 ## 2.1.5
 Revision: **236**  
 Release Date: **October 7, 2019**
