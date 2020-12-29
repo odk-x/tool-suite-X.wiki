@@ -3,6 +3,19 @@
 The ODK-X tools share common libraries. This attempts to describe all the changes, by revision, across the various tools.
 
 # Change Log
+## 2.1.7
+Revision: **240**  
+Release Date: **December 29, 2020**
+
+### Changes
+  * Add new date types ‘birth_date’ and ‘date_no_time’ prompt types that do NOT automatically adjust to the time zones. NOTE: All other datetime types adjust to time zones.
+  * Improved Sync-Endpoint script to make setup simpler
+  * Add ability to customize LDAP administrator password during Sync-Endpoint setup
+  * Android apps updated to target API 30
+  * Upgraded libraries to incorporate security and bug fixes 
+  * Switch from Fabric.io Crashlytics libraries to Firebase Crashlytics libraries
+  * Reformat some of the existing datetime formats to: “YYYY/MM/DD”
+
 ## 2.1.6
 Revision: **238**  
 Release Date: **December 20, 2019**
