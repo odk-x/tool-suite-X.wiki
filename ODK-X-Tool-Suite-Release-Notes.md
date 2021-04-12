@@ -3,7 +3,7 @@
 The ODK-X tools share common libraries. This attempts to describe all the changes, by revision, across the various tools.
 
 # Change Log
-## 2.1.8 Preview (In progress)
+## 2.1.8 Preview Release
 Revision: **242**  
 Preview Release Date: **April 11, 2021**
 
