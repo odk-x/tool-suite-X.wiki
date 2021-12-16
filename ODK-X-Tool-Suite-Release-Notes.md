@@ -3,6 +3,35 @@
 The ODK-X tools share common libraries. This attempts to describe all the changes, by revision, across the various tools.
 
 # Change Log
+
+## 2.1.9
+Revision: **244**  
+Full Release Date: **December 16, 2021**  
+Preview Release Date: **October 19, 2021**
+
+NOTE: Make sure you use Services 2.1.9 with Sync-Endpoint 2.1.9 as the protocol was updated with fixes.
+
+### Changes
+  * Remove dependency on OI File Manager
+  * Drop support for Android 4.4.4. Minimum Android version is 5.0
+  * Upgrade JavaScript libraries
+  * Upgrade Android java dependency libraries and remove multi-dex support
+  * Add new Calendar Date Prompts for Survey (GSoC)
+  * Revised Suitcase User-Interface (GSoC)
+  * Fix sync protocol so it detects if server has a new table (after a server reset) to prevent old data and new data syncing
+  * Sync speed improvements
+
+### Fixes
+  * ([#43](https://github.com/odk-x/tool-suite-X/issues/43) Scan should have an example form ([clarlars](https://github.com/clarlars))
+  * ([#52](https://github.com/odk-x/tool-suite-X/issues/52) Improve sync-client's handling of CSVs ([Shubhamr837](https://github.com/Shubhamr837))
+  * ([#71](https://github.com/odk-x/tool-suite-X/issues/71) Plot.xlsx and visit.xlsx styling needs to be fixed ([chinenyelilian](https://github.com/chinenyelilian))
+  * ([#79](https://github.com/odk-x/tool-suite-X/issues/79) Replace hardcoded column name strings ([ Lamouresparus](https://github.com/Lamouresparus)]
+  * ([#198](https://github.com/odk-x/tool-suite-X/issues/198)) Add description on app-designer's QR code generator ([EstherPhebe](https://github.com/EstherPhebe))
+  * ([#249](https://github.com/odk-x/tool-suite-X/issues/249)) init-odkx-sync-endpoint.py should use a shallow checkout of Sync Endpoint ([Shubhamr837](https://github.com/Shubhamr837))
+  * ([#251](https://github.com/odk-x/tool-suite-X/issues/251)) Update Button Label in Suitcase ([sanyud24](https://github.com/sanyud24))
+  * ([#286](https://github.com/odk-x/tool-suite-X/issues/286)) Error [object SQLError] when doing purge database in app designer/chrome ([EstherPhebe](https://github.com/EstherPhebe))
+  * ([#296](https://github.com/odk-x/tool-suite-X/issues/296)) Remove hardcoded strings in InitalizationUtil ([apigeoneer](https://github.com/apigeoneer))
+
 ## 2.1.8
 Revision: **242**  
 Full Release Date: **April 27, 2021**  
