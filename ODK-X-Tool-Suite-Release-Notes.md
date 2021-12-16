@@ -22,10 +22,10 @@ NOTE: Make sure you use Services 2.1.9 with Sync-Endpoint 2.1.9 as the protocol 
   * Sync speed improvements
 
 ### Fixes
-  * ([#43](https://github.com/odk-x/tool-suite-X/issues/43) Scan should have an example form ([clarlars](https://github.com/clarlars))
-  * ([#52](https://github.com/odk-x/tool-suite-X/issues/52) Improve sync-client's handling of CSVs ([Shubhamr837](https://github.com/Shubhamr837))
-  * ([#71](https://github.com/odk-x/tool-suite-X/issues/71) Plot.xlsx and visit.xlsx styling needs to be fixed ([chinenyelilian](https://github.com/chinenyelilian))
-  * ([#79](https://github.com/odk-x/tool-suite-X/issues/79) Replace hardcoded column name strings ([ Lamouresparus](https://github.com/Lamouresparus)]
+  * ([#43](https://github.com/odk-x/tool-suite-X/issues/43)) Scan should have an example form ([clarlars](https://github.com/clarlars))
+  * ([#52](https://github.com/odk-x/tool-suite-X/issues/52)) Improve sync-client's handling of CSVs ([Shubhamr837](https://github.com/Shubhamr837))
+  * ([#71](https://github.com/odk-x/tool-suite-X/issues/71)) Plot.xlsx and visit.xlsx styling needs to be fixed ([chinenyelilian](https://github.com/chinenyelilian))
+  * ([#79](https://github.com/odk-x/tool-suite-X/issues/79)) Replace hardcoded column name strings ([ Lamouresparus](https://github.com/Lamouresparus)]
   * ([#198](https://github.com/odk-x/tool-suite-X/issues/198)) Add description on app-designer's QR code generator ([EstherPhebe](https://github.com/EstherPhebe))
   * ([#249](https://github.com/odk-x/tool-suite-X/issues/249)) init-odkx-sync-endpoint.py should use a shallow checkout of Sync Endpoint ([Shubhamr837](https://github.com/Shubhamr837))
   * ([#251](https://github.com/odk-x/tool-suite-X/issues/251)) Update Button Label in Suitcase ([sanyud24](https://github.com/sanyud24))
