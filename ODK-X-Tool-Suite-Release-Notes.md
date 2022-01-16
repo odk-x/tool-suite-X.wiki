@@ -3,6 +3,12 @@
 The ODK-X tools share common libraries. This attempts to describe all the changes, by revision, across the various tools.
 
 # Change Log
+## 2.1.10
+Revision: **246**  
+Full Release Date: **January 9, 2022**  
+
+### Changes
+  * Downgrade handlebars library previous upgrade to fix select_one and other possible issues
 
 ## 2.1.9
 Revision: **244**  
