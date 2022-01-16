@@ -8,7 +8,7 @@ Revision: **246**
 Full Release Date: **January 9, 2022**  
 
 ### Changes
-  * Downgrade handlebars library previous upgrade to fix select_one and other possible issues
+  * Downgrade handlebars library previous upgrade (v4.7.7 -> v4.2.2) to fix select_one and other possible issues
 
 ## 2.1.9
 Revision: **244**  
